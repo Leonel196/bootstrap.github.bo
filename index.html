@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veterinaria San Bernardo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    </head>
+
+<body class="bg-light">
+    <div class="container-xxl p-2 p-md-4">
+
+        <header
+            class="row align-items-center justify-content-between p-3 mb-4 rounded-3 border border-secondary-subtle">
+            <div class="col-auto">
+                <div class="ratio ratio-1x1 w-25" style="min-width: 80px;">
+                    <img src="img/logo.jpg" class="img-fluid rounded-circle border **border-primary** border-4"
+                        alt="Logo Veterinaria">
+                </div>
+            </div>
+            <div class="col text-center">
+                <h1 class="mb-0 text-success-emphasis fs-2 fw-bolder">🐾Veterinaria "San Bernardo"🐾</h1>
+            </div>
+
+            <div class="col-auto">
+                <div class="dropdown">
+                    <button class="btn btn-primary text-white dropdown-toggle shadow-sm" type="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-list me-2"></i>Servicios
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end shadow border border-primary-subtle">
+                        <li>
+                            <h6 class="dropdown-header text-primary">Cuidado Esencial</h6>
+                        </li>
+                        <li><a class="dropdown-item" href="#consultas"><i class="bi bi-heart-pulse-fill me-2 text-danger"></i>
+                                Consultas Generales</a></li>
+                        <li><a class="dropdown-item" href="#vacunas"><i class="bi bi-shield-fill-check me-2 text-success"></i>
+                                Vacunación y Control</a></li>
+                        <li>
+                            <hr class="dropdown-divider">
+                        </li>
+                        <li>
+                            <h6 class="dropdown-header text-primary">Especializados</h6>
+                        </li>
+                        <li><a class="dropdown-item" href="#cirugia"><i class="bi bi-bandaid-fill me-2 text-danger"></i> Cirugía y
+                                Hospitalización</a></li>
+                        <li><a class="dropdown-item" href="#estetica"><i class="bi bi-scissors me-2 text-info"></i> Estética y
+                                Grooming</a></li>
+                        <li><a class="dropdown-item" href="#farmacia"><i class="bi bi-capsule me-2 text-primary"></i> Farmacia
+                                Veterinaria</a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <main class="mb-5">
+            <div id="vetCarousel" class="carousel slide shadow-lg rounded-3 border border-secondary-subtle"
+                data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#vetCarousel" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#vetCarousel" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#vetCarousel" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#vetCarousel" data-bs-slide-to="3"
+                        aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#vetCarousel" data-bs-slide-to="4"
+                        aria-label="Slide 5"></button>
+                </div>
+
+                <div class="carousel-inner rounded-3">
+                    <div class="carousel-item active" style="height: 800px;">
+                        <img src="img/veterinario.jpg" class="d-block w-100 h-100 object-fit-cover"
+                            alt="Veterinario revisando un perro con cariño">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                            <h5 class="fw-bold">Bienestar Garantizado</h5>
+                            <p>Cuidado profesional con el amor que merecen.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" style="height: 800px;">
+                        <img src="img/oficina.jpg" class="d-block w-100 h-100 object-fit-cover"
+                            alt="Recepción o consultorio limpio de la clínica">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                            <h5 class="fw-bold">Nuestras Instalaciones</h5>
+                            <p>Un ambiente seguro y cómodo para su tranquilidad.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" style="height: 800px;">
+                        <img src="img/equipos.jpg" class="d-block w-100 h-100 object-fit-cover"
+                            alt="Equipo médico avanzado de diagnóstico">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                            <h5 class="fw-bold">Diagnóstico Avanzado</h5>
+                            <p>Tecnología de punta para resultados rápidos y precisos.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" style="height: 800px;">
+                        <img src="img/atencion.jpg" class="d-block w-100 h-100 object-fit-cover"
+                            alt="Mascota en área de recuperación con manta limpia">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                            <h5 class="fw-bold">Hospitalización con Amor</h5>
+                            <p>Monitoreo constante y cuidados las 24 horas del día.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item" style="height: 800px;">
+                        <img src="img/productos.jpg" class="d-block w-100 h-100 object-fit-cover"
+                            alt="Estantes con alimentos y medicamentos veterinarios">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-2 rounded">
+                            <h5 class="fw-bold">Farmacia y Nutrición</h5>
+                            <p>Todo lo que necesita para el bienestar diario de su mascota.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#vetCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#vetCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </main>
+        
+        <div class="row g-4 mb-5">
+            <div class="col-12">
+                <div class="p-4 rounded-3 shadow-lg bg-white border border-secondary-subtle">
+                    <h2 class="text-center text-primary mb-4 border-bottom border-primary-subtle pb-2 fw-bolder"> Cuidados Esenciales para tu Mascota
+                    </h2>
+
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                        <div class="col">
+                            <div class="card h-100 border border-success-subtle shadow-lg bg-white text-dark">
+                                <div class="ratio ratio-4x3">
+                                    <img src="img/vacuna.jpg" class="card-img-top p-1 rounded-3 object-fit-cover"
+                                        alt="Perro siendo vacunado">
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title text-success fw-bold"><i class="bi bi-shield-fill-check me-2"></i> Vacunación y Desparasitación</h5>
+                                    <p class="card-text flex-grow-1 text-secondary">Es crucial seguir un calendario de
+                                        vacunas y realizar la desparasitación interna y externa de forma regular.</p>
+                                    <a href="#" class="btn btn-primary mt-2 fw-bold">Agendar Cita</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border border-success-subtle shadow-lg bg-white text-dark">
+                                <div class="ratio ratio-4x3">
+                                    <img src="img/alimentacion.jpg" class="card-img-top p-1 rounded-3 object-fit-cover"
+                                        alt="Comida de mascota">
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title text-success fw-bold"><i class="bi bi-lightning-fill me-2"></i> Nutrición Específica y Balanceada</h5>
+                                    <p class="card-text flex-grow-1 text-secondary">La dieta debe ser acorde a la edad,
+                                        raza, peso y nivel de actividad. Una nutrición adecuada es la base de un sistema
+                                        inmunológico fuerte.</p>
+                                    <a href="#" class="btn btn-primary mt-2 fw-bold">Ver Planes Nutricionales</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border border-success-subtle shadow-lg bg-white text-dark">
+                                <div class="ratio ratio-4x3">
+                                    <img src="img/ejercicio.jpg" class="card-img-top p-1 rounded-3 object-fit-cover"
+                                        alt="Perro jugando con una pelota">
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title text-success fw-bold"><i class="bi bi-heart-fill me-2"></i> Actividad Física y Mental</h5>
+                                    <p class="card-text flex-grow-1 text-secondary">Las mascotas necesitan
+                                        ejercicio diario para mantener un peso saludable, liberar energía y evitar el
+                                        aburrimiento.</p>
+                                    <a href="#" class="btn btn-primary mt-2 fw-bold">Consejos de Juegos</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border border-success-subtle shadow-lg bg-white text-dark">
+                                <div class="ratio ratio-4x3">
+                                    <img src="img/dental.jpg" class="card-img-top p-1 rounded-3 object-fit-cover"
+                                        alt="Perro con dientes limpios">
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title text-success fw-bold"><i class="bi bi-mouth-fill me-2"></i> Salud Dental Preventiva</h5>
+                                    <p class="card-text flex-grow-1 text-secondary">Los problemas dentales son muy
+                                        comunes. La higiene regular y los chequeos son clave para prevenir infecciones
+                                        graves.</p>
+                                    <a href="#" class="btn btn-primary mt-2 fw-bold">Higiene en Casa</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border border-success-subtle shadow-lg bg-white text-dark">
+                                <div class="ratio ratio-4x3">
+                                    <img src="img/chequeos.jpg" class="card-img-top p-1 rounded-3 object-fit-cover"
+                                        alt="Veterinario revisando un gato">
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title text-success fw-bold"><i class="bi bi-calendar-check-fill me-2"></i> Chequeos Anuales Obligatorios</h5>
+                                    <p class="card-text flex-grow-1 text-secondary">La prevención es vital. Visitar al
+                                        veterinario al menos una vez al año, aun si tu mascota se ve saludable, ayuda a
+                                        detectar problemas a tiempo.</p>
+                                    <a href="#" class="btn btn-primary mt-2 fw-bold">Chequeo Completo</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 border border-success-subtle shadow-lg bg-white text-dark">
+                                <div class="ratio ratio-4x3">
+                                    <img src="img/educacion.jpg" class="card-img-top p-1 rounded-3 object-fit-cover"
+                                        alt="Perro aprendiendo un truco">
+                                </div>
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title text-success fw-bold"><i class="bi bi-lightbulb-fill me-2"></i> Socialización y Educación</h5>
+                                    <p class="card-text flex-grow-1 text-secondary">Exponer a tu mascota a diferentes
+                                        personas, lugares y animales de forma positiva y controlada es fundamental para
+                                        su comportamiento.</p>
+                                    <a href="#" class="btn btn-primary mt-2 fw-bold">Clases de Obediencia</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row g-4 mb-5">
+
+            <div class="col-lg-4">
+                <div class="p-4 rounded-3 shadow-lg bg-white h-100 border border-primary-subtle">
+                    <h4 class="text-primary mb-4 text-center fw-bolder">Contáctanos y Síguenos </h4>
+
+                    <div class="mb-4 pb-3 border-bottom border-secondary">
+                        <h6 class="text-dark fw-bold mb-3"><i class="bi bi-info-circle-fill me-2 text-primary"></i> Información Clave
+                        </h6>
+
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-telephone-fill me-3 text-success fs-5"></i>
+                            <div>
+                                <p class="mb-0 small fw-bold">Teléfono Fijo:</p>
+                                <p class="mb-0 small text-secondary">(555) 123-4567</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-geo-alt-fill me-3 text-success fs-5"></i>
+                            <div>
+                                <p class="mb-0 small fw-bold">Ubicación:</p>
+                                <p class="mb-0 small text-secondary">Calle Ficticia 123, Ciudad</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-clock-fill me-3 text-success fs-5"></i>
+                            <div>
+                                <p class="mb-0 small fw-bold">Horario:</p>
+                                <p class="mb-0 small text-secondary">Lun-Vie 9am-6pm</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h6 class="text-dark fw-bold mb-3"><i class="bi bi-link-45deg me-2 text-primary"></i> Comunicación Directa
+                        </h6>
+
+                        <div class="d-grid gap-2 mb-3">
+                            <a href="https://wa.me/1234567890" class="btn btn-success text-white fw-bold shadow">
+                                <i class="bi bi-whatsapp me-2"></i> Envíanos un WhatsApp
+                            </a>
+                            <a href="mailto:info@sanbernardo.com" class="btn btn-primary text-white fw-bold shadow">
+                                <i class="bi bi-envelope-fill me-2"></i> Envíanos un Correo
+                            </a>
+                        </div>
+
+                        <hr class="text-secondary my-3">
+
+                        <h6 class="text-dark fw-bold mb-3 text-center"><i class="bi bi-share-fill me-2 text-primary"></i> Síguenos
+                        </h6>
+
+                        <div class="d-flex justify-content-around">
+                            <a href="#" class="btn btn-lg btn-primary rounded-circle shadow" aria-label="Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" class="btn btn-lg btn-secondary rounded-circle shadow" aria-label="Twitter">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+                            <a href="#" class="btn btn-lg btn-danger rounded-circle shadow" aria-label="Instagram">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-8">
+                <div class="p-4 rounded-3 shadow-lg bg-white h-100 border border-primary-subtle">
+                    <h4 class="text-primary mb-4 text-center fw-bolder">Solicita tu Cita Aquí</h4>
+
+                    <form>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="nombrePropietario" class="form-label text-dark fw-semibold">Nombre del
+                                    Propietario <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="nombrePropietario" placeholder="Tu nombre"
+                                    required>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label for="telefonoContacto" class="form-label text-dark fw-semibold">Teléfono de
+                                    Contacto <span class="text-danger">*</span></label>
+                                <input type="tel" class="form-control" id="telefonoContacto"
+                                    placeholder="Ej: 555 123 4567" required>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="nombreMascota" class="form-label text-dark fw-semibold">Nombre de la
+                                    Mascota <span class="text-danger">*</span></label>
+                                <input type="text" class="form-control" id="nombreMascota"
+                                    placeholder="Nombre de tu peludito" required>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label for="especieMascota" class="form-label text-dark fw-semibold">Especie de la
+                                    Mascota <span class="text-danger">*</span></label>
+                                <select class="form-select" id="especieMascota" required>
+                                    <option selected disabled value="">Selecciona la especie...</option>
+                                    <option value="Canino">Caninos (Perros)</option>
+                                    <option value="Felino">Felinos (Gatos)</option>
+                                    <option value="Otro">Otro</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <label for="edadMascota" class="form-label text-dark fw-semibold">Edad (Años)</label>
+                                <input type="number" class="form-control" id="edadMascota" min="0" placeholder="Ej: 3">
+                            </div>
+
+                            <div class="col-md-4 mb-3">
+                                <label for="fechaCita" class="form-label text-dark fw-semibold">Fecha Deseada <span
+                                            class="text-danger">*</span></label>
+                                <input type="date" class="form-control" id="fechaCita" required>
+                            </div>
+
+                            <div class="col-md-4 mb-3">
+                                <label for="horaCita" class="form-label text-dark fw-semibold">Hora Preferida <span
+                                            class="text-danger">*</span></label>
+                                <input type="time" class="form-control" id="horaCita" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="referenciaConsulta" class="form-label text-dark fw-semibold">Motivo de la
+                                Consulta</label>
+                            <textarea class="form-control" id="referenciaConsulta" rows="3"
+                                placeholder="Describe brevemente el problema o servicio que necesitas (ej: chequeo anual, cojera, corte de uñas)."></textarea>
+                        </div>
+
+                        <div class="d-grid gap-2 d-sm-flex justify-content-sm-end mt-4">
+                            <button type="submit" class="btn btn-success flex-fill flex-sm-grow-0 fw-bold">
+                                <i class="bi bi-send-fill me-1"></i> Confirmar Solicitud
+                            </button>
+                            <button type="reset" class="btn btn-danger flex-fill flex-sm-grow-0 fw-bold">
+                                <i class="bi bi-x-circle-fill me-1"></i> Limpiar Campos
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="row bg-primary-subtle text-primary-emphasis p-3 text-center rounded-3 shadow-sm border border-primary-subtle">
+            <p class="mb-0 small fw-bold">&copy; 2025 Veterinaria "San Bernardo". Todos los derechos reservados.</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
